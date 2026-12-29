@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "CLIP Video Incident Classification"
+type: software
+authors:
+  - given-names: Indika
+    family-names: Balapuwaduge
+version: 0.1.0
+keywords:
+  - zero-shot classification
+  - OpenCLIP
+  - video analysis
+  - temporal pooling
+  - computer vision

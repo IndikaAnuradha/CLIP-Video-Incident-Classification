@@ -1,0 +1,4 @@
+# Install compatible PyTorch/torchvision builds first if using CUDA.
+# Run from the repository root.
+-e .[notebook]
+# Optional: python -m pip install -e ".[decord]"

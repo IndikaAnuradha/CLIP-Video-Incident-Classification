@@ -1,0 +1,28 @@
+{
+  "Knife Threat": [
+    "a surveillance video of a person threatening someone with a knife",
+    "a person holding a knife toward another person threateningly",
+    "a dangerous scene with a knife being used as a weapon"
+  ],
+  "Handgun Pointing": [
+    "a surveillance video of a person pointing a handgun",
+    "a person aiming a handgun at someone",
+    "a gun being pointed in a threatening way"
+  ],
+  "Physical Fighting": [
+    "a surveillance video of two people fighting",
+    "a physical violent fight between people",
+    "people punching and fighting aggressively"
+  ],
+  "Running": [
+    "a surveillance video of people running",
+    "a person sprinting quickly in panic",
+    "people running away quickly"
+  ],
+  "Normal / No incident": [
+    "a normal CCTV surveillance video, no incident happening",
+    "people walking or standing calmly, normal public scene",
+    "a calm everyday situation, no weapons, no fighting, no running",
+    "ordinary activity in a public place, hands empty, no threats"
+  ]
+}
