@@ -250,15 +250,7 @@ before reporting scientific results.
 
 ## Citation and publishing
 
-Author: Indika Balapuwaduge. See `CITATION.cff` for software citation metadata.
-A repository URL, DOI and related publication can be added when verified.
-
-No software license has been selected by the author in this package. Before
-publishing, select an appropriate license if you have the necessary rights
-and check any institutional, collaborator, dataset and pretrained-model terms.
-Third-party dependencies and models have their own licensing requirements.
-No model weights or research video files are bundled.
-
+Author: Indika Balapuwaduge. 
 ## Acknowledgment
 
 This implementation uses OpenCLIP and the PyTorch ecosystem, with OpenCV and
