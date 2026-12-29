@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clip-video-incident-classification"
+version = "0.1.0"
+description = "Zero-shot OpenCLIP video incident classification with temporal score pooling."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Indika Balapuwaduge"}]
+dependencies = [
+  "numpy",
+  "Pillow",
+  "torch",
+  "torchvision",
+  "open-clip-torch",
+  "opencv-python",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipykernel"]
+decord = ["decord"]
+
+[project.scripts]
+clip-video = "clip_video.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clip_video = ["default_prompts.json"]
